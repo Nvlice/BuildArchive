@@ -1,0 +1,18 @@
+# Local configuration and firmware variables
+config.plist
+config.plist.*
+config-*.plist
+!config.example.plist
+nvram.plist
+nvram.plist.*
+/EFI/OC/SysReport/
+/SysReport/
+
+# Debug output, archives and local backups
+opencore-*.txt
+*.log
+*.zip
+/backups/
+/local/
+.DS_Store
+._*
