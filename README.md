@@ -1,10 +1,12 @@
-# Hackintosh
+# BuildArchive
 
-OpenCore file layout, hardware inventories and macOS compatibility tests.
+A personal archive of hardware builds, boot configurations, compatibility tests, and troubleshooting notes.
+
+The current collection focuses on OpenCore and macOS. Each build record documents the hardware tested, what worked, and which issues still need investigation.
 
 **This repository contains documentation and empty directories only.** Keep a working boot disk and test changes on a spare USB drive.
 
-## [Build archive](cases/en/README.md)
+## Build records
 
 Each machine has its own record in [English](cases/en/README.md) and [Simplified Chinese](cases/zh-CN/README.md). See the [B550M build](cases/en/001-b550m-ryzen-5600/README.md) or start with the [blank template](cases/en/_template/README.md).
 
@@ -33,3 +35,9 @@ Skip the .gitkeep placeholders when deploying files.
 ## Before committing
 
 Git ignores local config.plist files by default. To share a configuration, save a copy as EFI/OC/config.example.plist and remove SystemSerialNumber, MLB, SystemUUID, ROM and other personal identifiers. Review staged files, backups, screenshots and logs. Ignore rules do not apply to files Git already tracks.
+
+## Disclaimer
+
+This is an independent technical documentation project. It is not affiliated with, endorsed by, or sponsored by Apple Inc.
+
+Results apply to the specific hardware and software versions documented in each record. Compatibility may vary. Review the applicable software licenses and back up your data before making changes.
